@@ -25,6 +25,17 @@ to start services, there is a c1-init binary thats supervising and waiting for r
 
 simple rite
 
+if you're wondering why its called c1 the number is a major release, and to keep the name simple and rememberable 
+
+to keep stability you can use ./c0-* which is always going to work
+
+
+
+
+
+
+
+
 # why is this design even a thing
 
 its simple nothing complex and modular (and very scriptable!)

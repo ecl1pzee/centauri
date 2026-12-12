@@ -1,0 +1,3 @@
+These files are the cli, for example ./c0-start
+
+please do note that they should be compiled seperately as seperate bins, thanks!

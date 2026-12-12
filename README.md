@@ -25,5 +25,9 @@ to start services, there is a c1-init binary thats supervising and waiting for r
 
 simple rite
 
+# why is this design even a thing
+
+its simple nothing complex and modular (and very scriptable!)
+
 # eta wen
 probably in a week

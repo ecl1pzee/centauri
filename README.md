@@ -1,4 +1,5 @@
-![The centauri logo](https://github.com/ecl1pzee/centauri/centaurilogo
+![The centauri logo](https://github.com/ecl1pzee/centauri/centaurilogo)
+
 successor of kinit that (will) actually work(s)!
 
 this is a solo project of mine, so aureliusxyz will not be helping me, he is focusing on set else :eyes: :eyes:

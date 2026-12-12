@@ -1,4 +1,4 @@
-![The centauri logo](https://github.com/ecl1pzee/centauri/centaurilogo)
+![The centauri logo](https://github.com/ecl1pzee/centauri/blob/main/centaurilogo)
 
 successor of kinit that (will) actually work(s)!
 

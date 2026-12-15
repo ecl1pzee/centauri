@@ -42,4 +42,4 @@ to keep stability you can use ./c0-* which is always going to work
 its simple nothing complex and modular (and very scriptable!)
 
 # eta wen
-probably in a week
+probably in a month I got burn out :(
